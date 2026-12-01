@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "MAG-S3, MAG-S3b and MAG-S3c: recording the quantum compass, CISS non-reciprocity, cryptochrome order and real pair geometry"
+title: "MAG-S3, MAG-S3b, MAG-S3c, MAG-S3f and MAG-S2c: recording the quantum compass, CISS non-reciprocity, cryptochrome order, real pair geometry and many nuclei"
 type: software
-version: "0.3.4"
+version: "0.4.0"
 doi: "10.5281/zenodo.24197400"
 identifiers:
   - type: doi
@@ -38,9 +38,30 @@ authors:
     given-names: Julia
     affiliation: Siriona
     orcid: "https://orcid.org/0009-0005-4194-6059"
-date-released: 2026-11-13
+date-released: 2026-12-01
 license: MIT
 abstract: >-
+  Version 0.4.0 adds two pre-registered simulation studies. MAG-S3f (folder mag_s3f) asks whether in-plane disorder
+  of the cryptochrome molecules in the retina brings back the RP2 shape of the code that the nine-proton pattern p9
+  lost, and what the order does to the precision of the compass; its protocol was frozen on 26 November 2026 and
+  the SHA-256 posted in https://t.me/attractordm/81. With full disorder the p9 compass is labelled RP2 in 138 of
+  200 birds (H1 asked for 160, not met) and with sigma = 10 degrees in none; the share of variance in principal
+  components 4 and 5 predicts the label (AUC 0.876, H2 met); the median axial error is 5.42 degrees with order and
+  4.77 with full disorder (H3 met). Analyses after the run show that the contrast of order and disorder is robust
+  while the count of RP2 labels depends on the threshold of the topology rule, that the loss of signal under
+  disorder follows the azimuthal orders m of the yield, and that in the real pairs disorder raises the polarity
+  part of CISS relative to the axial part. MAG-S2c (folder mag_s2c) recomputes the real pairs FAD-W_C and FAD-W_D
+  of MAG-S3c with their dipolar coupling and a ladder of up to 11 protons (14 nuclei, Hilbert space up to 221,184),
+  by Chebyshev propagation of random nuclear states in Julia on the author's laptop from 29 November to 1 December
+  2026; its protocol was frozen on 29 November 2026 and the SHA-256 posted in https://t.me/attractordm/82. Full
+  in-plane disorder leaves 0.47 (jackknife SE 0.09) of the anisotropy amplitude in W_C at the Cry4a rates and
+  almost none in W_D (H1 and H2 met), but the share of order m = 0 and the amplitude left do not converge between 9
+  and 11 protons (H3 not met), so both verdicts are preliminary. The anisotropy range falls about 50-fold from 3 to
+  14 nuclei; fast recombination of W_C gives a 9 times larger range and keeps 0.71 of the amplitude; the dipolar
+  coupling lowers the range 1.2-11 times. Analyses after the run find the tolerance of H3 below the statistical
+  error of the shares and the shape of the response still changing with each group of protons, a check for
+  tensor-network methods with more nuclei. The files, runs and verdicts of MAG-S3, MAG-S3b and MAG-S3c are
+  unchanged.
   Version 0.3.4 corrects the interval of the difference that MAG-S3 reports for H3: the frozen analysis multiplies
   the exact conditional interval by the observed share of discordant birds, which made it too narrow, 0.369-0.440
   instead of 0.34-0.54; the verdict rests on the exact McNemar test and stays not met. It adds note 10 to the notes
@@ -94,6 +115,10 @@ abstract: >-
   and works found by a source check; the frozen files, the runs and the verdicts are those of version 0.2.0.
   Code is released under MIT; text, the protocols and the results under CC BY 4.0.
 keywords:
+  - in-plane disorder
+  - many-nuclei spin dynamics
+  - Chebyshev propagation
+  - Julia
   - spin relaxation
   - singlet-triplet dephasing
   - dipolar coupling

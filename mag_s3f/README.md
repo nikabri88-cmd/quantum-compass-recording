@@ -3,7 +3,7 @@
 A pre-registered simulation study of whether in-plane disorder of the cryptochrome molecules brings back the RP² shape of the radical-pair compass code that the nine-proton pattern lost in MAG-S3e, and what the order does to the precision with which the field direction can be read from the code.
 
 Author: Julia Ryzhkova (Siriona, siriona.one; ORCID 0009-0005-4194-6059).
-Status: protocol v0.3, frozen on 26 November 2026 (SHA-256 posted in https://t.me/attractordm/81, see FREEZE.txt); confirmatory run done on 26 November 2026, results below.
+Status: protocol v0.3, frozen on 26 November 2026 (SHA-256 posted in https://t.me/attractordm/81, see FREEZE.txt); confirmatory run done on 26 November 2026, results below. Published as part of release v0.4.0 of this repository (1 December 2026).
 
 ## The question
 

@@ -3,7 +3,7 @@
 A pre-registered simulation study of how much of the magnetic anisotropy of the cryptochrome 4a radical pairs FAD-W_C and FAD-W_D survives in-plane disorder of the receptor, once the electron-electron dipolar coupling and up to 11 protons are included, and whether that answer has converged with the number of nuclei.
 
 Author: Julia Ryzhkova (Siriona, siriona.one; ORCID 0009-0005-4194-6059).
-Status: protocol v0.3, frozen on 29 November 2026 (SHA-256 posted in https://t.me/attractordm/82, see FREEZE.txt); run done on the author's laptop from 29 November 13:59 to 1 December 2026 19:44 (laptop time, UTC+5), all 43 jobs; results below.
+Status: protocol v0.3, frozen on 29 November 2026 (SHA-256 posted in https://t.me/attractordm/82, see FREEZE.txt); run done on the author's laptop from 29 November 13:59 to 1 December 2026 19:44 (laptop time, UTC+5), all 43 jobs; results below. Published as part of release v0.4.0 of this repository (1 December 2026).
 
 ## The question
 
