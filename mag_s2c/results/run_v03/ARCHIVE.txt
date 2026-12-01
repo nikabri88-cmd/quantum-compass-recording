@@ -1,0 +1,1 @@
+out archive from the author's laptop: mag_s2c_out.zip, sha256 1aa548271938647cfcb120f544e6b4e27c64537a80bf4aebc6d6a059f1564fc8 (46 files, unpacked here as out/)

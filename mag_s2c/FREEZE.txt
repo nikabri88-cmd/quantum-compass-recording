@@ -1,0 +1,22 @@
+MAG-S2c. Real pairs W_C and W_D with many nuclei and the electron dipole. Freeze of protocol v0.3.
+
+Frozen: 29 November 2026, before the main run. The run starts only after the hashes are published on
+Telegram (t.me/attractordm) and the author's word "запускай".
+
+Machine of the run: author's laptop, Windows 11, Intel Core i5-8250U (4 cores, 8 threads), 7.9 GB RAM,
+Julia 1.13.4, 4 threads; package versions in env/Manifest.toml.
+
+Pre-run checks on the frozen code (code sha256 8ac7fa40...): prerun_logs/checks.log, 2026-11-29 08:37 UTC,
+I0-I5 passed. Pilot timing: prerun_logs/pilot.log (P9 cell about 0.4 h, P11 cell about 2.5 h at M = 2).
+
+Inputs: code/mag_s2c_inputs.json is built by code/make_inputs.py from
+  RadicalPy 1.0.9 database files flavin_anion.json (5173ab68...) and tryptophan_cation.json (64619bcb...),
+  exported in Colab (archive mag_s2c_radicalpy_1.0.9.zip, 08efa2e3...);
+  6PU0.pdb (39b25015...); MAG-S3c reference yields (confirmatory_s3c.tar.gz); MAG-S2b p9 yields (55b99b62...).
+  Rebuilt on 29 November 2026 from the same sources: identical bytes.
+
+Run:      julia --project=. -t 4 mag_s2c.jl run out
+Analysis: python3 -I code/analyze_s2c.py code/mag_s2c_inputs.json out results.json
+
+Development before the freeze (Python, recorded in the protocol): exact P0 and P3, trial random samples on
+P3 and P6 for W_C. P9, P11 and W_D above P0 were not computed before the freeze.

@@ -1,0 +1,44 @@
+MAG-S3f freeze before the confirmatory run, 26 November 2026 (UTC)
+
+The protocol v0.3, the code, the inputs (depth_p9.json from make_delta.py on trial birds 9601-9620), the requirements
+and the Colab notebook (build 6778571c05a5f4c5) were frozen after the review of the design (reviewer Z.ai, 26
+November; changes in v0.2, confirmed by the author) and the local checks: 27 of 27 tests, the physics check (I4, I6,
+I7) and the blind pipeline on birds 9451-9452 with a stand-in for ripser (valid, all invariants ok, output deleted).
+Cell 5 of the notebook starts only with the mark of a passed blind check (cell 4) of the same build.
+
+Their SHA-256 were posted in Telegram, https://t.me/attractordm/81. The public web view of the channel shows the post
+at 14:37 on 26 November, to the minute and without seconds (UTC, as for post 80 of MAG-S3e). Cell 5 printed the start
+of the run at 14:37:34 UTC. The post and the start fall in the same minute, and the public time stamps cannot show
+their order within it. The post holds the SHA-256 of every file that decides the verdicts (protocol, code, analysis,
+inputs, notebook, the full list SHA256SUMS_freeze.txt), and while it works cell 5 prints only exit codes and record
+counts, so nothing of the run could be seen before the post.
+
+The run went on a Colab runtime with 24 processors (OpenBLAS Haswell), not the TPU v6e-1 with 44 processes of earlier
+runs. I1 passed by tolerance (bars and null equal, max difference 0; the population fingerprint differs between BLAS
+architectures, as foreseen by I1), I3 bitwise, I4 by tolerance with 0 differences. The run started at 14:37:34 UTC,
+paused at the half-hour limit nine times and went on in the same session each time, and ended at 19:48:22 UTC with
+5000 records; the analysis followed at 19:48:27 UTC (results/confirmatory_run_v03/confirmatory.log). At 19:49:12 UTC
+cell 5 was started once more; the pipeline found the run complete, wrote no record and changed nothing. All 5000
+records carry the SHA-256 of the frozen code.
+
+Check after the run: results.json from the archive equals the uploaded results.json (SHA-256 9493c1f3...), and the
+frozen analyze_s3f.py run again here on the records of the archive gives the same results.json and analyze.log bit
+for bit.
+
+The full list of the frozen files is SHA256SUMS_freeze.txt; its SHA-256, posted with the others, is
+b199f7d52a596b4c84909ea4976ca8ed75649b288a2ca5f6200aa8efca4a88a5. Paths are relative to this folder. mag_s3e.py,
+make_p9.py, physics_p9.json, data/mag_s2b_yields_p9.csv and mag_s3_stage2_bird101.json are the frozen files of
+MAG-S3e v0.3 (https://t.me/attractordm/80); mag_s3.py, mag_s2.py, physics.json and mag_s2_bird1.json are the frozen
+files of MAG-S3 v0.1.0 (DOI 10.5281/zenodo.24043500).
+
+1aaacb070181a3e2c97d9e7a2b2ba4965f6b0b31a7c337ba158cc80f2c6525b1  protocol/MAG-S3f_protocol_v0.3_ru.md
+b1c7a67506073a852939d53c8adab780e5efdd8025623faee019fe1cb0434256  code/mag_s3f.py
+0215b373ccd36032c0633dbfa2fa275b2de2ea9f3a9612548b175cb35ca556a3  code/analyze_s3f.py
+a42eab6f2196ddd2ce0070140ce31a520f013b2cbb45c8b386518b13666fa2fb  code/test_s3f.py
+47af6d942e8953837e9ac0ce2a95ea058e58340bb756e6c47e9ace4bb9f5b1dc  code/make_delta.py
+d27c777cd06a7745cb55c360aa3d6fc5b7897fc02cde118303f5301e285cd987  code/depth_p9.json
+f8cfc9dd88ef777378b7a26b9f38fa5567a8e2e0a49609142dbca2a53988b8d3  code/scripts/pipeline.sh
+4e94b7c42905e48d253c5f52f3f3b26dc51fbfd7a73102af96f97b5254cd4773  notebooks/MAG-S3f_colab.ipynb
+
+Results: fe9dcbbec6768773d96afad888641d4120a5f975079d7e87c1c514eb9407adf6  results/confirmatory_run_v03/confirmatory_s3f.tar.gz
+         9493c1f3650157b1e71f64d9b543025828e72343c79501168d1979d6985ee3c3  results/confirmatory_run_v03/results.json

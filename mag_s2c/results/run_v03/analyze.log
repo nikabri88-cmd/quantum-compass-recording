@@ -1,0 +1,87 @@
+P0_C-cry4a_D_main_check                M=1 range=3.48e-04 m0=0.313 left40/60/360=0.644/0.570/0.559 noise=0.000
+P0_C-cry4a_D_main_main                 M=1 range=3.47e-04 m0=0.313 left40/60/360=0.644/0.570/0.559 noise=0.000
+P0_C-cry4a_noD_main_check              M=1 range=3.76e-03 m0=0.935 left40/60/360=0.976/0.970/0.967 noise=0.000
+P0_C-cry4a_noD_main_main               M=1 range=3.71e-03 m0=0.935 left40/60/360=0.976/0.970/0.967 noise=0.000
+P0_C-own_D_main_check                  M=1 range=3.40e-03 m0=0.145 left40/60/360=0.539/0.415/0.380 noise=0.000
+P0_C-own_D_main_main                   M=1 range=3.37e-03 m0=0.145 left40/60/360=0.539/0.415/0.380 noise=0.000
+P0_C-own_noD_main_check                M=1 range=3.03e-02 m0=0.938 left40/60/360=0.980/0.974/0.969 noise=0.000
+P0_C-own_noD_main_main                 M=1 range=2.99e-02 m0=0.938 left40/60/360=0.980/0.974/0.969 noise=0.000
+P0_D-cry4a_D_main_check                M=1 range=6.58e-04 m0=0.017 left40/60/360=0.602/0.413/0.131 noise=0.000
+P0_D-cry4a_D_main_main                 M=1 range=6.54e-04 m0=0.017 left40/60/360=0.602/0.413/0.131 noise=0.000
+P0_D-cry4a_noD_main_check              M=1 range=3.61e-03 m0=0.901 left40/60/360=0.957/0.950/0.949 noise=0.000
+P0_D-cry4a_noD_main_main               M=1 range=3.53e-03 m0=0.901 left40/60/360=0.957/0.950/0.949 noise=0.000
+P11_C-cry4a_D_main_main                M=8 range=7.23e-06 m0=0.219 left40/60/360=0.575/0.479/0.468 noise=0.108
+P11_C-cry4a_noD_main_main              M=4 range=2.16e-05 m0=0.097 left40/60/360=0.551/0.402/0.311 noise=0.084
+P11_C-own_D_main_main                  M=8 range=6.60e-05 m0=0.507 left40/60/360=0.760/0.716/0.712 noise=0.177
+P11_D-cry4a_D_main_main                M=2 range=1.33e-05 m0=0.000 left40/60/360=0.746/0.543/0.000 noise=0.082
+P11_D-cry4a_noD_main_main              M=4 range=1.63e-05 m0=0.582 left40/60/360=0.799/0.766/0.763 noise=0.108
+P3_C-cry4a_D_alt_trp_main              M=1 range=6.53e-05 m0=0.007 left40/60/360=0.433/0.215/0.085 noise=0.000
+P3_C-cry4a_D_main_check                M=1 range=5.08e-05 m0=0.001 left40/60/360=0.416/0.184/0.033 noise=0.000
+P3_C-cry4a_D_main_main                 M=1 range=5.03e-05 m0=0.001 left40/60/360=0.416/0.184/0.033 noise=0.000
+P3_C-cry4a_noD_main_check              M=1 range=4.17e-04 m0=0.085 left40/60/360=0.644/0.482/0.291 noise=0.000
+P3_C-cry4a_noD_main_main               M=1 range=4.12e-04 m0=0.085 left40/60/360=0.644/0.482/0.291 noise=0.000
+P3_C-own_D_alt_trp_main                M=1 range=4.74e-04 m0=0.014 left40/60/360=0.438/0.228/0.118 noise=0.000
+P3_C-own_D_main_check                  M=1 range=4.16e-04 m0=0.014 left40/60/360=0.426/0.211/0.117 noise=0.000
+P3_C-own_D_main_main                   M=1 range=4.15e-04 m0=0.014 left40/60/360=0.426/0.211/0.117 noise=0.000
+P3_C-own_noD_main_check                M=1 range=3.18e-03 m0=0.047 left40/60/360=0.633/0.455/0.216 noise=0.000
+P3_C-own_noD_main_main                 M=1 range=3.14e-03 m0=0.047 left40/60/360=0.633/0.455/0.216 noise=0.000
+P3_D-cry4a_D_alt_trp_main              M=1 range=8.49e-05 m0=0.007 left40/60/360=0.747/0.547/0.084 noise=0.000
+P3_D-cry4a_D_main_check                M=1 range=6.36e-05 m0=0.012 left40/60/360=0.777/0.576/0.110 noise=0.000
+P3_D-cry4a_D_main_main                 M=1 range=6.32e-05 m0=0.012 left40/60/360=0.777/0.576/0.110 noise=0.000
+P3_D-cry4a_noD_main_check              M=1 range=3.81e-04 m0=0.180 left40/60/360=0.577/0.464/0.424 noise=0.000
+P3_D-cry4a_noD_main_main               M=1 range=3.83e-04 m0=0.180 left40/60/360=0.577/0.464/0.424 noise=0.000
+P6_C-cry4a_D_main_main                 M=8 range=3.15e-05 m0=0.544 left40/60/360=0.789/0.748/0.737 noise=0.319
+P6_C-cry4a_noD_main_main               M=2 range=1.11e-04 m0=0.489 left40/60/360=0.853/0.780/0.699 noise=0.078
+P6_C-own_D_main_main                   M=8 range=1.97e-04 m0=0.000 left40/60/360=0.377/0.112/0.000 noise=1.078
+P6_D-cry4a_D_main_main                 M=8 range=2.16e-05 m0=0.000 left40/60/360=0.377/0.111/0.000 noise=1.018
+P6_D-cry4a_noD_main_main               M=8 range=6.40e-05 m0=0.126 left40/60/360=0.653/0.508/0.354 noise=0.114
+P9_C-cry4a_D_alt_fad_main              M=8 range=1.63e-05 m0=0.146 left40/60/360=0.601/0.469/0.382 noise=0.218
+P9_C-cry4a_D_main_main                 M=8 range=1.72e-05 m0=0.170 left40/60/360=0.561/0.446/0.412 noise=0.274
+P9_C-cry4a_noD_main_main               M=2 range=7.56e-05 m0=0.524 left40/60/360=0.849/0.786/0.724 noise=0.014
+P9_C-own_D_main_main                   M=8 range=1.10e-04 m0=0.536 left40/60/360=0.776/0.736/0.732 noise=0.935
+P9_D-cry4a_D_main_main                 M=8 range=1.46e-05 m0=0.559 left40/60/360=0.906/0.837/0.747 noise=0.186
+P9_D-cry4a_noD_main_main               M=4 range=3.74e-05 m0=0.238 left40/60/360=0.771/0.647/0.488 noise=0.050
+{
+ "hypotheses": {
+  "H1": {
+   "value": 0.46826867329009236,
+   "limit": 0.56,
+   "met": true
+  },
+  "H2": {
+   "value": 2.508475337616871e-09,
+   "limit": 0.2,
+   "met": true
+  },
+  "H3": {
+   "cells": {
+    "C-cry4a": {
+     "d_m0": 0.04975946905160947,
+     "d_left360": 0.05654536652539899,
+     "met": false
+    },
+    "C-own": {
+     "d_m0": 0.029512163245779655,
+     "d_left360": 0.0204348402746255,
+     "met": true
+    },
+    "D-cry4a": {
+     "d_m0": 0.5585773376996486,
+     "d_left360": 0.7473803141306831,
+     "met": false
+    }
+   },
+   "met": false
+  }
+ },
+ "invariants": {
+  "I6": {
+   "max_share_diff": {
+    "C-cry4a": 4.298265988316244e-08,
+    "C-own": 8.700912233761127e-09,
+    "D-cry4a": 8.510338490030911e-07
+   },
+   "passed": true
+  }
+ }
+}

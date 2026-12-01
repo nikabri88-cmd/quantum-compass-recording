@@ -1,0 +1,36 @@
+[2026-11-26T14:37:34Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T14:37:40Z] physics exit 0
+[2026-11-26T15:13:23Z] run exit 3
+[2026-11-26T15:13:23Z] run paused at the time limit; rerun the same command
+[2026-11-26T15:13:23Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T15:47:49Z] run exit 3
+[2026-11-26T15:47:49Z] run paused at the time limit; rerun the same command
+[2026-11-26T15:47:49Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T16:22:11Z] run exit 3
+[2026-11-26T16:22:11Z] run paused at the time limit; rerun the same command
+[2026-11-26T16:22:11Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T16:56:48Z] run exit 3
+[2026-11-26T16:56:48Z] run paused at the time limit; rerun the same command
+[2026-11-26T16:56:48Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T17:31:14Z] run exit 3
+[2026-11-26T17:31:14Z] run paused at the time limit; rerun the same command
+[2026-11-26T17:31:14Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T18:05:28Z] run exit 3
+[2026-11-26T18:05:28Z] run paused at the time limit; rerun the same command
+[2026-11-26T18:05:28Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T18:39:12Z] run exit 3
+[2026-11-26T18:39:12Z] run paused at the time limit; rerun the same command
+[2026-11-26T18:39:12Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T19:10:36Z] run exit 3
+[2026-11-26T19:10:36Z] run paused at the time limit; rerun the same command
+[2026-11-26T19:10:37Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T19:42:03Z] run exit 3
+[2026-11-26T19:42:03Z] run paused at the time limit; rerun the same command
+[2026-11-26T19:42:03Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T19:48:22Z] run exit 0
+[2026-11-26T19:48:22Z] records 5000
+[2026-11-26T19:48:27Z] analyze exit 0
+[2026-11-26T19:48:27Z] done
+[2026-11-26T19:49:12Z] confirmatory run in /content/work/confirmatory_s3f with 24 workers (24 processors)
+[2026-11-26T19:49:12Z] records 5000
+[2026-11-26T19:49:12Z] done

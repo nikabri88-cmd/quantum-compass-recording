@@ -1,0 +1,1173 @@
+{
+ "anatomy": {
+  "gate/rp2": {
+   "rp2": {
+    "n": 196,
+    "second_h1_over_longest": {
+     "q10": 0.2893474391439812,
+     "median": 0.3229231752692716,
+     "q90": 0.36155540632089184
+    },
+    "share_second_loop_also_in_Z3": 0.9183673469387755,
+    "share_within_0_40_to_0_45": 0.00510204081632653
+   },
+   "klein": {
+    "n": 4,
+    "second_h1_over_longest": {
+     "q10": 0.40431576167921546,
+     "median": 0.42199631537087745,
+     "q90": 0.4376627796228866
+    },
+    "share_second_loop_also_in_Z3": 0.5,
+    "share_within_0_40_to_0_45": 1.0
+   }
+  },
+  "gate/sphere": {},
+  "gate/compass": {
+   "rp2": {
+    "n": 166,
+    "second_h1_over_longest": {
+     "q10": 0.3084775895268834,
+     "median": 0.3449810513202589,
+     "q90": 0.3867130192230504
+    },
+    "share_second_loop_also_in_Z3": 0.9578313253012049,
+    "share_within_0_40_to_0_45": 0.024096385542168676
+   },
+   "klein": {
+    "n": 30,
+    "second_h1_over_longest": {
+     "q10": 0.41175541774819296,
+     "median": 0.41772053347770965,
+     "q90": 0.4526143841677454
+    },
+    "share_second_loop_also_in_Z3": 0.7666666666666667,
+    "share_within_0_40_to_0_45": 0.8666666666666667
+   }
+  },
+  "mags2_s10/compass": {
+   "rp2": {
+    "n": 172,
+    "second_h1_over_longest": {
+     "q10": 0.3002872974924269,
+     "median": 0.3452022647291269,
+     "q90": 0.39367448963244067
+    },
+    "share_second_loop_also_in_Z3": 0.936046511627907,
+    "share_within_0_40_to_0_45": 0.05232558139534884
+   },
+   "klein": {
+    "n": 23,
+    "second_h1_over_longest": {
+     "q10": 0.40427722637156854,
+     "median": 0.4227731088540156,
+     "q90": 0.47522101625684643
+    },
+    "share_second_loop_also_in_Z3": 0.8695652173913043,
+    "share_within_0_40_to_0_45": 0.7391304347826086
+   }
+  },
+  "mags2_s360/compass": {
+   "rp2": {
+    "n": 175,
+    "second_h1_over_longest": {
+     "q10": 0.30232727546249416,
+     "median": 0.35146327922497494,
+     "q90": 0.3859611756478618
+    },
+    "share_second_loop_also_in_Z3": 0.9371428571428572,
+    "share_within_0_40_to_0_45": 0.017142857142857144
+   },
+   "klein": {
+    "n": 23,
+    "second_h1_over_longest": {
+     "q10": 0.40655326481921655,
+     "median": 0.42090340949206095,
+     "q90": 0.4518712995998488
+    },
+    "share_second_loop_also_in_Z3": 0.8260869565217391,
+    "share_within_0_40_to_0_45": 0.8695652173913043
+   }
+  },
+  "p9_s10/compass": {},
+  "p9_s40/compass": {
+   "rp2": {
+    "n": 82,
+    "second_h1_over_longest": {
+     "q10": 0.3795440982117106,
+     "median": 0.48498356260186276,
+     "q90": 0.5837080305936245
+    },
+    "share_second_loop_also_in_Z3": 0.9512195121951219,
+    "share_within_0_40_to_0_45": 0.1951219512195122
+   },
+   "klein": {
+    "n": 32,
+    "second_h1_over_longest": {
+     "q10": 0.5263399186289368,
+     "median": 0.5879429243882341,
+     "q90": 0.6542441263429639
+    },
+    "share_second_loop_also_in_Z3": 0.9375,
+    "share_within_0_40_to_0_45": 0.0
+   }
+  },
+  "p9_s60/compass": {
+   "rp2": {
+    "n": 139,
+    "second_h1_over_longest": {
+     "q10": 0.3467674231697942,
+     "median": 0.4076046645599092,
+     "q90": 0.4869117349661618
+    },
+    "share_second_loop_also_in_Z3": 0.9496402877697842,
+    "share_within_0_40_to_0_45": 0.35251798561151076
+   },
+   "klein": {
+    "n": 40,
+    "second_h1_over_longest": {
+     "q10": 0.43285696494228104,
+     "median": 0.486156104692719,
+     "q90": 0.5515285555551801
+    },
+    "share_second_loop_also_in_Z3": 0.85,
+    "share_within_0_40_to_0_45": 0.25
+   }
+  },
+  "p9_s360/compass": {
+   "rp2": {
+    "n": 138,
+    "second_h1_over_longest": {
+     "q10": 0.36409129341393254,
+     "median": 0.4205133351862593,
+     "q90": 0.47926155202066356
+    },
+    "share_second_loop_also_in_Z3": 0.9202898550724637,
+    "share_within_0_40_to_0_45": 0.36231884057971014
+   },
+   "klein": {
+    "n": 45,
+    "second_h1_over_longest": {
+     "q10": 0.44095172549785916,
+     "median": 0.47526477077017537,
+     "q90": 0.5677498004315448
+    },
+    "share_second_loop_also_in_Z3": 0.9111111111111111,
+    "share_within_0_40_to_0_45": 0.26666666666666666
+   }
+  },
+  "p9q_s360/compass": {
+   "rp2": {
+    "n": 160,
+    "second_h1_over_longest": {
+     "q10": 0.3013874209288828,
+     "median": 0.34725685619398466,
+     "q90": 0.3987941293165358
+    },
+    "share_second_loop_also_in_Z3": 0.95625,
+    "share_within_0_40_to_0_45": 0.075
+   },
+   "klein": {
+    "n": 34,
+    "second_h1_over_longest": {
+     "q10": 0.4066414918148309,
+     "median": 0.4261554070419269,
+     "q90": 0.4796851435075602
+    },
+    "share_second_loop_also_in_Z3": 0.9117647058823529,
+    "share_within_0_40_to_0_45": 0.6764705882352942
+   }
+  },
+  "p9_s360_depth/compass": {
+   "rp2": {
+    "n": 182,
+    "second_h1_over_longest": {
+     "q10": 0.41248672367236416,
+     "median": 0.48448025294094565,
+     "q90": 0.5759669803099261
+    },
+    "share_second_loop_also_in_Z3": 0.9175824175824175,
+    "share_within_0_40_to_0_45": 0.26373626373626374
+   },
+   "klein": {
+    "n": 12,
+    "second_h1_over_longest": {
+     "q10": 0.517260547564497,
+     "median": 0.5581158410307854,
+     "q90": 0.5999819461041759
+    },
+    "share_second_loop_also_in_Z3": 0.9166666666666666,
+    "share_within_0_40_to_0_45": 0.0
+   }
+  },
+  "p9_s60_depth/compass": {
+   "rp2": {
+    "n": 187,
+    "second_h1_over_longest": {
+     "q10": 0.4060777911182623,
+     "median": 0.47431317652181937,
+     "q90": 0.5546879854165734
+    },
+    "share_second_loop_also_in_Z3": 0.8983957219251337,
+    "share_within_0_40_to_0_45": 0.3048128342245989
+   },
+   "klein": {
+    "n": 12,
+    "second_h1_over_longest": {
+     "q10": 0.4994764023122315,
+     "median": 0.5565443682382525,
+     "q90": 0.6542432677149974
+    },
+    "share_second_loop_also_in_Z3": 0.8333333333333334,
+    "share_within_0_40_to_0_45": 0.0
+   }
+  }
+ },
+ "sensitivity": {
+  "rel0.35_null3.0": {
+   "gate/rp2": {
+    "rp2": 151,
+    "klein": 43,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 199
+   },
+   "gate/compass": {
+    "rp2": 99,
+    "klein": 62,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 98,
+    "klein": 65,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 83,
+    "klein": 76,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 16
+   },
+   "p9_s40/compass": {
+    "rp2": 8,
+    "klein": 28,
+    "sphere": 0
+   },
+   "p9_s60/compass": {
+    "rp2": 28,
+    "klein": 32,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 16,
+    "klein": 36,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 85,
+    "klein": 57,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 54,
+    "klein": 60,
+    "sphere": 0
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 52,
+    "klein": 65,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.35_null4.0": {
+   "gate/rp2": {
+    "rp2": 165,
+    "klein": 31,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 199
+   },
+   "gate/compass": {
+    "rp2": 131,
+    "klein": 55,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 142,
+    "klein": 41,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 131,
+    "klein": 52,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 118
+   },
+   "p9_s40/compass": {
+    "rp2": 82,
+    "klein": 32,
+    "sphere": 6
+   },
+   "p9_s60/compass": {
+    "rp2": 136,
+    "klein": 42,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 138,
+    "klein": 44,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 138,
+    "klein": 43,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 181,
+    "klein": 12,
+    "sphere": 1
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 186,
+    "klein": 12,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.35_null5.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 194,
+    "klein": 5,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 194,
+    "klein": 5,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 194,
+    "klein": 6,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 189
+   },
+   "p9_s40/compass": {
+    "rp2": 121,
+    "klein": 1,
+    "sphere": 27
+   },
+   "p9_s60/compass": {
+    "rp2": 195,
+    "klein": 4,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 192,
+    "klein": 6,
+    "sphere": 1
+   },
+   "p9q_s360/compass": {
+    "rp2": 193,
+    "klein": 7,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 190,
+    "klein": 0,
+    "sphere": 2
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 191,
+    "klein": 0,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.4_null3.0": {
+   "gate/rp2": {
+    "rp2": 195,
+    "klein": 4,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 161,
+    "klein": 34,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 163,
+    "klein": 31,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 171,
+    "klein": 25,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 21
+   },
+   "p9_s40/compass": {
+    "rp2": 14,
+    "klein": 30,
+    "sphere": 0
+   },
+   "p9_s60/compass": {
+    "rp2": 64,
+    "klein": 64,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 49,
+    "klein": 71,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 146,
+    "klein": 44,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 55,
+    "klein": 65,
+    "sphere": 0
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 59,
+    "klein": 70,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.4_null4.0": {
+   "gate/rp2": {
+    "rp2": 196,
+    "klein": 4,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 166,
+    "klein": 30,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 172,
+    "klein": 23,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 175,
+    "klein": 23,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 118
+   },
+   "p9_s40/compass": {
+    "rp2": 82,
+    "klein": 32,
+    "sphere": 6
+   },
+   "p9_s60/compass": {
+    "rp2": 139,
+    "klein": 40,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 138,
+    "klein": 45,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 160,
+    "klein": 34,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 182,
+    "klein": 12,
+    "sphere": 1
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 187,
+    "klein": 12,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.4_null5.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 194,
+    "klein": 5,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 193,
+    "klein": 5,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 194,
+    "klein": 6,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 189
+   },
+   "p9_s40/compass": {
+    "rp2": 121,
+    "klein": 1,
+    "sphere": 27
+   },
+   "p9_s60/compass": {
+    "rp2": 194,
+    "klein": 4,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 192,
+    "klein": 6,
+    "sphere": 1
+   },
+   "p9q_s360/compass": {
+    "rp2": 193,
+    "klein": 7,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 190,
+    "klein": 0,
+    "sphere": 2
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 191,
+    "klein": 0,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.45_null3.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 190,
+    "klein": 8,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 192,
+    "klein": 6,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 196,
+    "klein": 3,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 48
+   },
+   "p9_s40/compass": {
+    "rp2": 27,
+    "klein": 39,
+    "sphere": 0
+   },
+   "p9_s60/compass": {
+    "rp2": 118,
+    "klein": 47,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 108,
+    "klein": 64,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 185,
+    "klein": 14,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 87,
+    "klein": 53,
+    "sphere": 0
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 90,
+    "klein": 67,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.45_null4.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 191,
+    "klein": 7,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 192,
+    "klein": 7,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 197,
+    "klein": 3,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 120
+   },
+   "p9_s40/compass": {
+    "rp2": 82,
+    "klein": 32,
+    "sphere": 6
+   },
+   "p9_s60/compass": {
+    "rp2": 148,
+    "klein": 33,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 151,
+    "klein": 36,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 187,
+    "klein": 13,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 183,
+    "klein": 12,
+    "sphere": 1
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 186,
+    "klein": 12,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.45_null5.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 193,
+    "klein": 5,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 196,
+    "klein": 3,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 198,
+    "klein": 2,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 189
+   },
+   "p9_s40/compass": {
+    "rp2": 121,
+    "klein": 1,
+    "sphere": 27
+   },
+   "p9_s60/compass": {
+    "rp2": 192,
+    "klein": 4,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 191,
+    "klein": 6,
+    "sphere": 1
+   },
+   "p9q_s360/compass": {
+    "rp2": 196,
+    "klein": 4,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 190,
+    "klein": 0,
+    "sphere": 2
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 191,
+    "klein": 0,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.5_null3.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 196,
+    "klein": 1,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 198,
+    "klein": 1,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 198,
+    "klein": 1,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 81
+   },
+   "p9_s40/compass": {
+    "rp2": 54,
+    "klein": 36,
+    "sphere": 1
+   },
+   "p9_s60/compass": {
+    "rp2": 163,
+    "klein": 25,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 163,
+    "klein": 23,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 116,
+    "klein": 56,
+    "sphere": 0
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 135,
+    "klein": 44,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.5_null4.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 196,
+    "klein": 1,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 198,
+    "klein": 1,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 198,
+    "klein": 1,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 131
+   },
+   "p9_s40/compass": {
+    "rp2": 83,
+    "klein": 31,
+    "sphere": 6
+   },
+   "p9_s60/compass": {
+    "rp2": 170,
+    "klein": 22,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 173,
+    "klein": 17,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 198,
+    "klein": 1,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 182,
+    "klein": 12,
+    "sphere": 1
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 187,
+    "klein": 10,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.5_null5.0": {
+   "gate/rp2": {
+    "rp2": 200,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 196,
+    "klein": 1,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 199,
+    "klein": 0,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 198,
+    "klein": 1,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 189
+   },
+   "p9_s40/compass": {
+    "rp2": 121,
+    "klein": 1,
+    "sphere": 27
+   },
+   "p9_s60/compass": {
+    "rp2": 191,
+    "klein": 4,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 190,
+    "klein": 4,
+    "sphere": 1
+   },
+   "p9q_s360/compass": {
+    "rp2": 199,
+    "klein": 0,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 189,
+    "klein": 0,
+    "sphere": 2
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 190,
+    "klein": 0,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.55_null3.0": {
+   "gate/rp2": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 194,
+    "klein": 0,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 199,
+    "klein": 0,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 117
+   },
+   "p9_s40/compass": {
+    "rp2": 73,
+    "klein": 39,
+    "sphere": 2
+   },
+   "p9_s60/compass": {
+    "rp2": 181,
+    "klein": 10,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 180,
+    "klein": 10,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 197,
+    "klein": 1,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 149,
+    "klein": 33,
+    "sphere": 0
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 169,
+    "klein": 18,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.55_null4.0": {
+   "gate/rp2": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 194,
+    "klein": 0,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 199,
+    "klein": 0,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 145
+   },
+   "p9_s40/compass": {
+    "rp2": 88,
+    "klein": 29,
+    "sphere": 7
+   },
+   "p9_s60/compass": {
+    "rp2": 184,
+    "klein": 7,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 180,
+    "klein": 10,
+    "sphere": 0
+   },
+   "p9q_s360/compass": {
+    "rp2": 197,
+    "klein": 1,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 183,
+    "klein": 6,
+    "sphere": 1
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 184,
+    "klein": 7,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  },
+  "rel0.55_null5.0": {
+   "gate/rp2": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "gate/sphere": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 200
+   },
+   "gate/compass": {
+    "rp2": 194,
+    "klein": 0,
+    "sphere": 0
+   },
+   "mags2_s10/compass": {
+    "rp2": 199,
+    "klein": 0,
+    "sphere": 0
+   },
+   "mags2_s360/compass": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "p9_s10/compass": {
+    "rp2": 0,
+    "klein": 0,
+    "sphere": 189
+   },
+   "p9_s40/compass": {
+    "rp2": 121,
+    "klein": 1,
+    "sphere": 27
+   },
+   "p9_s60/compass": {
+    "rp2": 190,
+    "klein": 2,
+    "sphere": 0
+   },
+   "p9_s360/compass": {
+    "rp2": 188,
+    "klein": 3,
+    "sphere": 1
+   },
+   "p9q_s360/compass": {
+    "rp2": 198,
+    "klein": 0,
+    "sphere": 0
+   },
+   "p9_s360_depth/compass": {
+    "rp2": 184,
+    "klein": 0,
+    "sphere": 2
+   },
+   "p9_s60_depth/compass": {
+    "rp2": 184,
+    "klein": 0,
+    "sphere": 0
+   },
+   "max_false_rp2_per_control_cell": 0
+  }
+ }
+}

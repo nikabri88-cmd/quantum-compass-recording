@@ -1,0 +1,26 @@
+MAG-S2c run record (written after the freeze; not part of SHA256SUMS_freeze.txt)
+
+Freeze published: https://t.me/attractordm/82 (29 November 2026)
+Freeze package: MAG-S2c_v0.3_freeze.zip sha256 3c37096ed3f5e5ba646eab44ca5ab51bf239afe2b8e392e61ed2da4fec18ba57
+SHA256SUMS_freeze.txt sha256 2677286a320e59c83a6b8ce7aa36e10548483487842a1a29bf997aad99f1e402
+Checked against the post: protocol, code, inputs, analysis hashes match.
+Main run started by the author: 29.11.2026 13:59 local time of the laptop (job 1/43 P0_C-cry4a_D_main_main), command: julia --project=. -t 4 mag_s2c.jl run out
+29.11 20:53 (screen photo): job 31 P9_C-cry4a_D finished with M = 8, pattern SE 2.270e-06, range 1.724e-05, rule I3 not met at M_MAX; run continues per protocol (job 32 P9_C-own_D started 20:53). Note: the whole-plan time on screen assumes M = 2 for jobs not yet started.
+29.11 ~21:30 (screen photo): job 32 P9_C-own_D at M = 2: pattern SE 7.159e-05, range 1.521e-04, rule I3 not met; escalating to M = 4 (then 8) per protocol. C-own (k_R = 1.2e7) is far noisier per sample than C-cry4a.
+30.11 02:24 (screen photo): job 33 P9_D-cry4a_D finished with M = 8, pattern SE 1.716e-06, range 1.456e-05, rule I3 not met; job 34 P11_C-cry4a_D started 30.11 02:24.
+30.11 13:55 (screen photo): job 34 P11_C-cry4a_D finished (02:24 -> 13:55, M = 8): pattern SE 6.309e-07, range 7.230e-06, rule I3 met. Job 35 P11_C-own_D started 30.11 13:55.
+30.11 ~17:02 (screen photo): job 35 P11_C-own_D at M = 2: pattern SE 1.870e-05, range 9.693e-05, rule I3 not met; escalating to M = 4.
+30.11 ~20:14 (screen photo): job 35 P11_C-own_D at M = 4: pattern SE 1.111e-05, range 9.017e-05, rule I3 not met; escalating to M = 8 (576 trajectories to go).
+01.12 02:49 (screen photo): job 35 P11_C-own_D finished at M = 8: pattern SE 7.839e-06, range 6.597e-05, rule I3 not met at M_MAX. Job 36 P11_D-cry4a_D started 01.12 02:49.
+01.12 05:41 (screen photo): job 36 P11_D-cry4a_D finished at M = 2: pattern SE 1.115e-06, range 1.329e-05, rule I3 met. All 36 main jobs done. Job 37 P6_C-cry4a_noD started 01.12 05:41; plan estimate: finish around 01.12 13:47.
+01.12 (user message): job 39 running.
+01.12 (user message): job 39 finished fine, job 40 running.
+01.12 05:44 (screen photo): job 37 P6_C-cry4a_noD finished at M = 2: pattern SE 8.558e-06, range 1.113e-04, rule I3 met.
+01.12 05:54 (screen photo): job 38 P6_D-cry4a_noD finished at M = 8: pattern SE 5.511e-06, range 6.400e-05, rule I3 met.
+01.12 06:25 (screen photo): job 39 P9_C-cry4a_noD finished at M = 2: pattern SE 2.556e-06, range 7.556e-05, rule I3 met. Job 40 P9_D-cry4a_noD started 01.12 06:25; plan estimate: finish around 01.12 13:10-13:30.
+01.12 06:55 (screen photo): job 40 P9_D-cry4a_noD at M = 2: pattern SE 3.732e-06, range 3.705e-05, rule I3 not met; escalated to M = 4 (576 trajectories). Final line of job 40 not photographed.
+01.12 12:26 (screen photo): job 41 P11_C-cry4a_noD finished at M = 4: pattern SE 1.641e-06, range 2.164e-05, rule I3 met. Job 42 P11_D-cry4a_noD started 01.12 12:26; plan estimate: finish around 01.12 15:28.
+01.12 19:44 (screen photo): job 43 P9_C-cry4a_D_alt_fad finished at M = 8: pattern SE 2.006e-06, range 1.629e-05, rule I3 not met at M_MAX. "== done 01.12 19:44": all 43 jobs finished. Final lines of jobs 40 and 42 not photographed; they are in the out files.
+01.12 (upload): out archive fcd034f9-mag_s2c_out.zip sha256 1aa548271938647cfcb120f544e6b4e27c64537a80bf4aebc6d6a059f1564fc8, 46 files, extracted to untrusted dir. Frozen analyze_s2c.py (1d50f2c9…), inputs (d6c8a06b…) and code (8ac7fa40…) hashes matched freeze.
+Frozen analysis: H1 met (P11 C-cry4a left360 0.468 ± 0.089 jackknife, limit 0.56); H2 met (P11 D-cry4a left360 ~0, raw m0 share 0.014, M = 2, no jackknife SE); H3 not met (C-cry4a d_m0 0.050, d_left360 0.057; C-own 0.030/0.020 met; D-cry4a 0.559/0.747). I6 passed. Per protocol: H1 and H2 read as preliminary; P11 patterns not final for MAG-S3g.
+results/results.json sha256 7508a1e694f6b91029999dd1261eaddb46f1a52b126d348898575969cc6cfd0b

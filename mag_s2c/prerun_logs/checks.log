@@ -1,0 +1,8 @@
+MAG-S2c checks, 2026-11-29T08:37:27.071 UTC, julia 1.13.4, threads 4, Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz
+I0     ok    inputs sha256 d6c8a06bd6a4a9bb7935c7fc9a4b05fd541dd04c43694aed88c8d16214d0c9a6, code sha256 8ac7fa403f0f0f0148f8831b34398a30212a7d9e8c5c5459e1d71af4eaaaccb3
+I1     ok    P0 vs MAG-S3c: dense 4.94e-11, propagator 1.90e-10 (limit 1e-9)
+I2     ok    P3 vs Python reference: dense 7.99e-15, propagator (C-own, 216 states) 1.94e-14
+I3a    ok    P3, 8 random states: |mean - exact| / SE = 1.63, 1.76, 1.17
+I4     ok    P6: a dt 40 vs 20 differ by 2.22e-16; Phi_F + Phi_R - 1 = 8.88e-16; K = 80, Q = 36, steps 46
+I5     ok    largest residual angle of the tensor rotations 9.34 deg (limit 10)
+ALL CHECKS PASSED

@@ -1,0 +1,19 @@
+MAG-S3f, protocol 0.3, birds 501-700 (confirmatory)
+run valid: True
+invariants: I1 ok, I2 ok, I3 ok, I4 ok, I5 ok, I6 ok, I7 ok
+atlas gate: RP2 196/200, sphere 200/200, need 160: open
+Q1 false RP2 in controls: met
+Q2 MAG-S2 RP2 by level: met {'s10': 172, 's20': 177, 's30': 172, 's40': 182, 's50': 164, 's60': 177, 's360': 175}
+Q3 p9 RP2 at 10 degrees: met (0, limit 10)
+H1 not met: p9 RP2 at 360 138/200 (need 160), at 10 0; discordant 138/0, p = 2.87e-42
+H2 met: AUC 0.876, 95% [0.859, 0.893], 504 RP2 of 1400 records
+H3 met: median axial error p9 at 10 5.4, at 360 4.8 degrees; higher at 10 in 200, at 360 in 0, p = 1.436e-34; error higher with order (10 degrees)
+S2 trend of p9 RP2: shares [0.0, 0.0, 0.01, 0.41, 0.715, 0.695, 0.69], p increase 9.741e-140
+S3 smallest level with p9 RP2 >= 160: None
+RP2 of the compass and median of the median axial error by level
+  p9     10:   0   5.4 | 20:   0   5.3 | 30:   2   5.2 | 40:  82   5.1 | 50: 143   5.0 | 60: 139   4.9 | 360: 138   4.8
+  p9q    10:   2   6.3 | 20:  30   6.1 | 30: 133   5.8 | 40: 144   5.4 | 50: 153   5.2 | 60: 170   5.1 | 360: 160   5.0
+  mags2  10: 172   4.9 | 20: 177   4.8 | 30: 172   4.8 | 40: 182   4.7 | 50: 164   4.7 | 60: 177   4.7 | 360: 175   4.7
+  depth s40: delta 0.7469, RP2 100 (main 82), median error 7.1 (main 5.1)
+  depth s60: delta 0.6707, RP2 187 (main 139), median error 7.7 (main 4.9)
+  depth s360: delta 0.6222, RP2 182 (main 138), median error 8.2 (main 4.8)

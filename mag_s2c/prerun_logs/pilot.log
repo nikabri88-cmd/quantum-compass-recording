@@ -1,0 +1,2 @@
+P9: dimension 55296, one trajectory 12.7 s alone, 19.9 s each with 4 threads at once; one cell at M = 2: about 0.4 h; Phi_F = 0.9809731422, sum-1 = -1.8e-15, K = 80, Q = 36, steps 51
+P11: dimension 221184, one trajectory 61.9 s alone, 124.0 s each with 4 threads at once; one cell at M = 2: about 2.5 h; Phi_F = 0.9811564226, sum-1 = 2.4e-15, K = 80, Q = 36, steps 54

@@ -1,0 +1,39 @@
+2026-11-29T13:07:34.742 P6_C-cry4a_D_main_main M=2 SE=9.666607e-06 range=3.407768e-05 not met
+2026-11-29T13:10:12.636 P6_C-cry4a_D_main_main M=4 SE=5.108858e-06 range=3.472599e-05 not met
+2026-11-29T13:15:28.680 P6_C-cry4a_D_main_main M=8 SE=4.414981e-06 range=3.146561e-05 not met
+2026-11-29T13:18:25.527 P6_C-own_D_main_main M=2 SE=1.162608e-04 range=3.126502e-04 not met
+2026-11-29T13:21:42.069 P6_C-own_D_main_main M=4 SE=5.326617e-05 range=2.905816e-04 not met
+2026-11-29T13:27:26.494 P6_C-own_D_main_main M=8 SE=5.380245e-05 range=1.966420e-04 not met
+2026-11-29T13:29:57.944 P6_D-cry4a_D_main_main M=2 SE=8.067725e-06 range=2.730302e-05 not met
+2026-11-29T13:32:50.842 P6_D-cry4a_D_main_main M=4 SE=8.604441e-06 range=2.179847e-05 not met
+2026-11-29T13:38:19.458 P6_D-cry4a_D_main_main M=8 SE=5.097821e-06 range=2.161424e-05 not met
+2026-11-29T14:11:13.817 P9_C-cry4a_D_main_main M=2 SE=6.222305e-06 range=1.755176e-05 not met
+2026-11-29T14:44:32.982 P9_C-cry4a_D_main_main M=4 SE=4.043374e-06 range=1.638439e-05 not met
+2026-11-29T15:53:06.235 P9_C-cry4a_D_main_main M=8 SE=2.270234e-06 range=1.724250e-05 not met
+2026-11-29T16:30:43.125 P9_C-own_D_main_main M=2 SE=7.159323e-05 range=1.520789e-04 not met
+2026-11-29T17:07:21.755 P9_C-own_D_main_main M=4 SE=4.645876e-05 range=9.956884e-05 not met
+2026-11-29T18:24:13.124 P9_C-own_D_main_main M=8 SE=2.536062e-05 range=1.103616e-04 not met
+2026-11-29T19:08:32.477 P9_D-cry4a_D_main_main M=2 SE=3.239788e-06 range=1.493722e-05 not met
+2026-11-29T19:54:17.135 P9_D-cry4a_D_main_main M=4 SE=2.678944e-06 range=1.405310e-05 not met
+2026-11-29T21:24:39.255 P9_D-cry4a_D_main_main M=8 SE=1.715576e-06 range=1.455509e-05 not met
+2026-11-30T00:32:54.643 P11_C-cry4a_D_main_main M=2 SE=1.829486e-06 range=9.293768e-06 not met
+2026-11-30T03:17:12.132 P11_C-cry4a_D_main_main M=4 SE=9.949592e-07 range=8.817517e-06 not met
+2026-11-30T08:55:38.769 P11_C-cry4a_D_main_main M=8 SE=6.309386e-07 range=7.229651e-06 met
+2026-11-30T12:02:19.938 P11_C-own_D_main_main M=2 SE=1.870479e-05 range=9.692760e-05 not met
+2026-11-30T15:14:09.030 P11_C-own_D_main_main M=4 SE=1.111483e-05 range=9.016510e-05 not met
+2026-11-30T21:49:11.179 P11_C-own_D_main_main M=8 SE=7.838716e-06 range=6.597048e-05 not met
+2026-12-01T00:41:33.060 P11_D-cry4a_D_main_main M=2 SE=1.115461e-06 range=1.329274e-05 met
+2026-12-01T00:44:23.346 P6_C-cry4a_noD_main_main M=2 SE=8.557614e-06 range=1.112857e-04 met
+2026-12-01T00:47:05.285 P6_D-cry4a_noD_main_main M=2 SE=8.697008e-06 range=7.701042e-05 not met
+2026-12-01T00:49:43.792 P6_D-cry4a_noD_main_main M=4 SE=8.224477e-06 range=6.594407e-05 not met
+2026-12-01T00:54:56.784 P6_D-cry4a_noD_main_main M=8 SE=5.511286e-06 range=6.400220e-05 met
+2026-12-01T01:25:06.279 P9_C-cry4a_noD_main_main M=2 SE=2.556155e-06 range=7.555962e-05 met
+2026-12-01T01:55:43.967 P9_D-cry4a_noD_main_main M=2 SE=3.731779e-06 range=3.704671e-05 not met
+2026-12-01T02:25:49.889 P9_D-cry4a_noD_main_main M=4 SE=2.529195e-06 range=3.735083e-05 met
+2026-12-01T04:53:20.627 P11_C-cry4a_noD_main_main M=2 SE=2.453441e-06 range=2.099457e-05 not met
+2026-12-01T07:26:00.232 P11_C-cry4a_noD_main_main M=4 SE=1.640891e-06 range=2.164131e-05 met
+2026-12-01T10:00:19.745 P11_D-cry4a_noD_main_main M=2 SE=2.066596e-06 range=2.060197e-05 not met
+2026-12-01T12:29:31.957 P11_D-cry4a_noD_main_main M=4 SE=1.359246e-06 range=1.627925e-05 met
+2026-12-01T13:05:10.059 P9_C-cry4a_D_alt_fad_main M=2 SE=6.032539e-06 range=1.687542e-05 not met
+2026-12-01T13:37:14.765 P9_C-cry4a_D_alt_fad_main M=4 SE=3.949932e-06 range=1.650239e-05 not met
+2026-12-01T14:44:00.955 P9_C-cry4a_D_alt_fad_main M=8 SE=2.006290e-06 range=1.628723e-05 not met
